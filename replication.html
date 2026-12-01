@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Follow a Replication Fork | DNA Visual Lab</title><link rel="stylesheet" href="style.css"><script src="lab.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to activity</a><header><div class="bar"><a class="brand" href="index.html">DNA Visual Lab</a><button id="projector" type="button" aria-pressed="false">Projector mode</button></div>
+<nav aria-label="Lab pages"><a href="index.html">Start</a><a href="models.html">Build Models</a><a href="replication.html" aria-current="page">Copy DNA</a><a href="chromosomes.html">Compare Cells</a><a href="escape.html">Escape Room</a></nav></header>
+<main id="main"><h1>Follow a Replication Fork</h1>
+<section class="panel"><h2>Step Through the Copy</h2><p>Both original strands are templates. Follow one fork moving to the right. The diagram shows a simplified sequence of events.</p>
+<div id="fork-picture" class="diagram"></div>
+<p id="fork-legend" class="note">Blue rails = original DNA. Colored rungs = bases. Teal rails = new DNA. Dashed orange segments = RNA primers.</p>
+<div class="actions"><button type="button" id="prev-step">Previous step</button><button type="button" class="primary" id="next-step">Next step</button><button type="button" id="reset-fork">Reset</button></div>
+<div id="fork-step" class="feedback" role="status"></div>
+<details><summary>Open the Class Slide Showing the Fork</summary><figure><img src="slide-23.jpg" alt="A replication fork with a continuous leading strand and lagging-strand fragments. Labels identify helicase, primase, and DNA polymerase."><figcaption>Class slide 23 · DNA Structure, Function, Replication</figcaption></figure></details>
+</section><section class="panel"><h2>What If an Enzyme Is Missing?</h2>
+<label for="enzyme">Remove an enzyme</label>
+<select id="enzyme"><option value="helicase">Helicase</option><option value="primase">Primase</option><option value="polymerase">DNA polymerase</option><option value="ligase">Ligase</option><option value="topoisomerase">Topoisomerase</option></select>
+<form id="enzyme-form"><fieldset><legend>Predict Which Problem Will Occur</legend>
+<label><input required type="radio" name="prediction" value="helicase"> The fork cannot keep opening the double helix.</label>
+<label><input type="radio" name="prediction" value="primase"> New RNA starting points are missing.</label>
+<label><input type="radio" name="prediction" value="polymerase"> The cell cannot extend new DNA strands.</label>
+<label><input type="radio" name="prediction" value="ligase"> Breaks between adjacent fragments stay open.</label>
+<label><input type="radio" name="prediction" value="topoisomerase"> Twisting builds up ahead of the fork.</label></fieldset>
+<button class="primary">Test prediction</button></form><p id="enzyme-feedback" class="feedback" role="status"></p><div id="enzyme-result" hidden><h3>Where Copying Gets Stuck</h3><div id="enzyme-diagram" class="diagram"></div><p class="note">Blue rails = original DNA. Colored rungs = bases. Teal rails = new DNA. Dashed orange segments = RNA primers.</p></div></section>
+<p class="note">Reading · <a href="https://openstax.org/books/concepts-biology/pages/9-2-dna-replication">OpenStax DNA Replication</a></p>
+<nav class="page-links" aria-label="Previous or next activity"><a href="models.html">← Build Models</a><a class="primary" href="chromosomes.html">Continue to Compare Cells →</a></nav><noscript><p>Enable JavaScript to use the interactive models.</p></noscript></main>
+</body></html>
